@@ -1,1 +1,2 @@
-einstein_files/
+einstein_files*/
+__pycache__/
